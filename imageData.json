@@ -1,0 +1,590 @@
+{
+  "Caption": null,
+  "DenseCaptions": {
+    "Values": [
+      {
+        "Confidence": 0.74701536,
+        "Text": "a close-up of a id card",
+        "BoundingBox": { "X": 0, "Y": 0, "Width": 1114, "Height": 700 }
+      },
+      {
+        "Confidence": 0.7438403,
+        "Text": "a person in a yellow shirt",
+        "BoundingBox": { "X": 12, "Y": 229, "Width": 228, "Height": 243 }
+      }
+    ]
+  },
+  "Metadata": { "Height": 700, "Width": 1114 },
+  "ModelVersion": "2023-10-01",
+  "Objects": {
+    "Values": [
+      {
+        "BoundingBox": { "X": 23, "Y": 227, "Width": 229, "Height": 255 },
+        "Tags": [{ "Confidence": 0.817, "Name": "person" }]
+      },
+      {
+        "BoundingBox": { "X": 15, "Y": 36, "Width": 806, "Height": 647 },
+        "Tags": [{ "Confidence": 0.527, "Name": "Office supplies" }]
+      }
+    ]
+  },
+  "People": {
+    "Values": [
+      {
+        "BoundingBox": { "X": 17, "Y": 232, "Width": 232, "Height": 248 },
+        "Confidence": 0.06521168
+      },
+      {
+        "BoundingBox": { "X": 0, "Y": 0, "Width": 1110, "Height": 698 },
+        "Confidence": 0.009314022
+      },
+      {
+        "BoundingBox": { "X": 1, "Y": 448, "Width": 33, "Height": 250 },
+        "Confidence": 0.0018810552
+      },
+      {
+        "BoundingBox": { "X": 1, "Y": 573, "Width": 21, "Height": 125 },
+        "Confidence": 0.0015291647
+      },
+      {
+        "BoundingBox": { "X": 2, "Y": 0, "Width": 388, "Height": 695 },
+        "Confidence": 0.0013498672
+      }
+    ]
+  },
+  "Read": {
+    "Blocks": [
+      {
+        "Lines": [
+          {
+            "Text": "FEDERAL REPUBLIC OF NIGERIA",
+            "BoundingPolygon": [
+              { "X": 121, "Y": 59 },
+              { "X": 775, "Y": 59 },
+              { "X": 775, "Y": 100 },
+              { "X": 121, "Y": 100 }
+            ],
+            "Words": [
+              {
+                "Text": "FEDERAL",
+                "BoundingPolygon": [
+                  { "X": 122, "Y": 61 },
+                  { "X": 304, "Y": 60 },
+                  { "X": 304, "Y": 100 },
+                  { "X": 121, "Y": 100 }
+                ],
+                "Confidence": 0.994
+              },
+              {
+                "Text": "REPUBLIC",
+                "BoundingPolygon": [
+                  { "X": 318, "Y": 60 },
+                  { "X": 511, "Y": 60 },
+                  { "X": 511, "Y": 101 },
+                  { "X": 318, "Y": 100 }
+                ],
+                "Confidence": 0.993
+              },
+              {
+                "Text": "OF",
+                "BoundingPolygon": [
+                  { "X": 528, "Y": 60 },
+                  { "X": 586, "Y": 60 },
+                  { "X": 585, "Y": 101 },
+                  { "X": 527, "Y": 101 }
+                ],
+                "Confidence": 0.993
+              },
+              {
+                "Text": "NIGERIA",
+                "BoundingPolygon": [
+                  { "X": 597, "Y": 60 },
+                  { "X": 763, "Y": 60 },
+                  { "X": 763, "Y": 101 },
+                  { "X": 596, "Y": 101 }
+                ],
+                "Confidence": 0.993
+              }
+            ]
+          },
+          {
+            "Text": "DIGITAL NIN SLIP",
+            "BoundingPolygon": [
+              { "X": 118, "Y": 101 },
+              { "X": 432, "Y": 101 },
+              { "X": 432, "Y": 136 },
+              { "X": 118, "Y": 136 }
+            ],
+            "Words": [
+              {
+                "Text": "DIGITAL",
+                "BoundingPolygon": [
+                  { "X": 120, "Y": 101 },
+                  { "X": 262, "Y": 102 },
+                  { "X": 261, "Y": 137 },
+                  { "X": 119, "Y": 137 }
+                ],
+                "Confidence": 0.995
+              },
+              {
+                "Text": "NIN",
+                "BoundingPolygon": [
+                  { "X": 274, "Y": 102 },
+                  { "X": 333, "Y": 102 },
+                  { "X": 332, "Y": 137 },
+                  { "X": 273, "Y": 137 }
+                ],
+                "Confidence": 0.994
+              },
+              {
+                "Text": "SLIP",
+                "BoundingPolygon": [
+                  { "X": 357, "Y": 102 },
+                  { "X": 427, "Y": 103 },
+                  { "X": 427, "Y": 136 },
+                  { "X": 356, "Y": 137 }
+                ],
+                "Confidence": 0.993
+              }
+            ]
+          },
+          {
+            "Text": "SURNAME/NOM",
+            "BoundingPolygon": [
+              { "X": 289, "Y": 199 },
+              { "X": 532, "Y": 199 },
+              { "X": 532, "Y": 231 },
+              { "X": 288, "Y": 230 }
+            ],
+            "Words": [
+              {
+                "Text": "SURNAME/NOM",
+                "BoundingPolygon": [
+                  { "X": 292, "Y": 199 },
+                  { "X": 516, "Y": 200 },
+                  { "X": 515, "Y": 232 },
+                  { "X": 291, "Y": 231 }
+                ],
+                "Confidence": 0.994
+              }
+            ]
+          },
+          {
+            "Text": "EDAWARE",
+            "BoundingPolygon": [
+              { "X": 288, "Y": 235 },
+              { "X": 464, "Y": 235 },
+              { "X": 464, "Y": 271 },
+              { "X": 288, "Y": 271 }
+            ],
+            "Words": [
+              {
+                "Text": "EDAWARE",
+                "BoundingPolygon": [
+                  { "X": 292, "Y": 236 },
+                  { "X": 460, "Y": 237 },
+                  { "X": 459, "Y": 271 },
+                  { "X": 291, "Y": 272 }
+                ],
+                "Confidence": 0.995
+              }
+            ]
+          },
+          {
+            "Text": "GIVEN NAMES/PR\u00C9NOMS",
+            "BoundingPolygon": [
+              { "X": 289, "Y": 295 },
+              { "X": 669, "Y": 296 },
+              { "X": 669, "Y": 327 },
+              { "X": 289, "Y": 326 }
+            ],
+            "Words": [
+              {
+                "Text": "GIVEN",
+                "BoundingPolygon": [
+                  { "X": 290, "Y": 296 },
+                  { "X": 377, "Y": 296 },
+                  { "X": 376, "Y": 327 },
+                  { "X": 290, "Y": 327 }
+                ],
+                "Confidence": 0.993
+              },
+              {
+                "Text": "NAMES/PR\u00C9NOMS",
+                "BoundingPolygon": [
+                  { "X": 395, "Y": 297 },
+                  { "X": 666, "Y": 297 },
+                  { "X": 664, "Y": 327 },
+                  { "X": 394, "Y": 327 }
+                ],
+                "Confidence": 0.577
+              }
+            ]
+          },
+          {
+            "Text": "OGHENEKARO RICHARD",
+            "BoundingPolygon": [
+              { "X": 289, "Y": 332 },
+              { "X": 738, "Y": 332 },
+              { "X": 738, "Y": 367 },
+              { "X": 289, "Y": 368 }
+            ],
+            "Words": [
+              {
+                "Text": "OGHENEKARO",
+                "BoundingPolygon": [
+                  { "X": 290, "Y": 333 },
+                  { "X": 533, "Y": 332 },
+                  { "X": 533, "Y": 369 },
+                  { "X": 289, "Y": 369 }
+                ],
+                "Confidence": 0.993
+              },
+              {
+                "Text": "RICHARD",
+                "BoundingPolygon": [
+                  { "X": 565, "Y": 332 },
+                  { "X": 735, "Y": 333 },
+                  { "X": 734, "Y": 368 },
+                  { "X": 564, "Y": 369 }
+                ],
+                "Confidence": 0.993
+              }
+            ]
+          },
+          {
+            "Text": "DATE OF BIRTH",
+            "BoundingPolygon": [
+              { "X": 290, "Y": 391 },
+              { "X": 519, "Y": 391 },
+              { "X": 519, "Y": 424 },
+              { "X": 290, "Y": 424 }
+            ],
+            "Words": [
+              {
+                "Text": "DATE",
+                "BoundingPolygon": [
+                  { "X": 290, "Y": 392 },
+                  { "X": 367, "Y": 392 },
+                  { "X": 367, "Y": 425 },
+                  { "X": 290, "Y": 424 }
+                ],
+                "Confidence": 0.987
+              },
+              {
+                "Text": "OF",
+                "BoundingPolygon": [
+                  { "X": 378, "Y": 392 },
+                  { "X": 419, "Y": 392 },
+                  { "X": 419, "Y": 425 },
+                  { "X": 378, "Y": 425 }
+                ],
+                "Confidence": 0.993
+              },
+              {
+                "Text": "BIRTH",
+                "BoundingPolygon": [
+                  { "X": 428, "Y": 392 },
+                  { "X": 509, "Y": 392 },
+                  { "X": 509, "Y": 425 },
+                  { "X": 428, "Y": 425 }
+                ],
+                "Confidence": 0.996
+              }
+            ]
+          },
+          {
+            "Text": "SEX/SEXE",
+            "BoundingPolygon": [
+              { "X": 621, "Y": 393 },
+              { "X": 763, "Y": 392 },
+              { "X": 763, "Y": 423 },
+              { "X": 621, "Y": 424 }
+            ],
+            "Words": [
+              {
+                "Text": "SEX/SEXE",
+                "BoundingPolygon": [
+                  { "X": 624, "Y": 393 },
+                  { "X": 760, "Y": 393 },
+                  { "X": 760, "Y": 424 },
+                  { "X": 624, "Y": 425 }
+                ],
+                "Confidence": 0.99
+              }
+            ]
+          },
+          {
+            "Text": "NGA",
+            "BoundingPolygon": [
+              { "X": 879, "Y": 370 },
+              { "X": 999, "Y": 370 },
+              { "X": 998, "Y": 416 },
+              { "X": 877, "Y": 415 }
+            ],
+            "Words": [
+              {
+                "Text": "NGA",
+                "BoundingPolygon": [
+                  { "X": 877, "Y": 370 },
+                  { "X": 987, "Y": 370 },
+                  { "X": 986, "Y": 416 },
+                  { "X": 877, "Y": 415 }
+                ],
+                "Confidence": 0.998
+              }
+            ]
+          },
+          {
+            "Text": "27 NOV 1999",
+            "BoundingPolygon": [
+              { "X": 289, "Y": 428 },
+              { "X": 564, "Y": 427 },
+              { "X": 564, "Y": 464 },
+              { "X": 289, "Y": 464 }
+            ],
+            "Words": [
+              {
+                "Text": "27",
+                "BoundingPolygon": [
+                  { "X": 293, "Y": 428 },
+                  { "X": 338, "Y": 428 },
+                  { "X": 337, "Y": 465 },
+                  { "X": 292, "Y": 465 }
+                ],
+                "Confidence": 0.998
+              },
+              {
+                "Text": "NOV",
+                "BoundingPolygon": [
+                  { "X": 363, "Y": 428 },
+                  { "X": 432, "Y": 428 },
+                  { "X": 432, "Y": 465 },
+                  { "X": 362, "Y": 465 }
+                ],
+                "Confidence": 0.998
+              },
+              {
+                "Text": "1999",
+                "BoundingPolygon": [
+                  { "X": 469, "Y": 428 },
+                  { "X": 560, "Y": 427 },
+                  { "X": 560, "Y": 465 },
+                  { "X": 469, "Y": 465 }
+                ],
+                "Confidence": 0.989
+              }
+            ]
+          },
+          {
+            "Text": "M",
+            "BoundingPolygon": [
+              { "X": 624, "Y": 431 },
+              { "X": 649, "Y": 430 },
+              { "X": 648, "Y": 463 },
+              { "X": 624, "Y": 463 }
+            ],
+            "Words": [
+              {
+                "Text": "M",
+                "BoundingPolygon": [
+                  { "X": 624, "Y": 430 },
+                  { "X": 638, "Y": 430 },
+                  { "X": 639, "Y": 463 },
+                  { "X": 624, "Y": 463 }
+                ],
+                "Confidence": 0.994
+              }
+            ]
+          },
+          {
+            "Text": "ISSUE DATE",
+            "BoundingPolygon": [
+              { "X": 853, "Y": 441 },
+              { "X": 1008, "Y": 441 },
+              { "X": 1008, "Y": 473 },
+              { "X": 853, "Y": 472 }
+            ],
+            "Words": [
+              {
+                "Text": "ISSUE",
+                "BoundingPolygon": [
+                  { "X": 855, "Y": 441 },
+                  { "X": 932, "Y": 441 },
+                  { "X": 931, "Y": 473 },
+                  { "X": 854, "Y": 473 }
+                ],
+                "Confidence": 0.993
+              },
+              {
+                "Text": "DATE",
+                "BoundingPolygon": [
+                  { "X": 939, "Y": 441 },
+                  { "X": 1008, "Y": 441 },
+                  { "X": 1007, "Y": 474 },
+                  { "X": 938, "Y": 473 }
+                ],
+                "Confidence": 0.988
+              }
+            ]
+          },
+          {
+            "Text": "06 MAY 2024",
+            "BoundingPolygon": [
+              { "X": 821, "Y": 478 },
+              { "X": 1051, "Y": 478 },
+              { "X": 1051, "Y": 513 },
+              { "X": 821, "Y": 514 }
+            ],
+            "Words": [
+              {
+                "Text": "06",
+                "BoundingPolygon": [
+                  { "X": 823, "Y": 479 },
+                  { "X": 864, "Y": 479 },
+                  { "X": 863, "Y": 514 },
+                  { "X": 822, "Y": 514 }
+                ],
+                "Confidence": 0.993
+              },
+              {
+                "Text": "MAY",
+                "BoundingPolygon": [
+                  { "X": 886, "Y": 479 },
+                  { "X": 948, "Y": 479 },
+                  { "X": 947, "Y": 514 },
+                  { "X": 885, "Y": 514 }
+                ],
+                "Confidence": 0.998
+              },
+              {
+                "Text": "2024",
+                "BoundingPolygon": [
+                  { "X": 974, "Y": 479 },
+                  { "X": 1052, "Y": 479 },
+                  { "X": 1052, "Y": 514 },
+                  { "X": 973, "Y": 514 }
+                ],
+                "Confidence": 0.993
+              }
+            ]
+          },
+          {
+            "Text": "National Identification Number (NIN)",
+            "BoundingPolygon": [
+              { "X": 261, "Y": 555 },
+              { "X": 857, "Y": 555 },
+              { "X": 857, "Y": 592 },
+              { "X": 261, "Y": 591 }
+            ],
+            "Words": [
+              {
+                "Text": "National",
+                "BoundingPolygon": [
+                  { "X": 262, "Y": 557 },
+                  { "X": 403, "Y": 557 },
+                  { "X": 402, "Y": 590 },
+                  { "X": 262, "Y": 589 }
+                ],
+                "Confidence": 0.995
+              },
+              {
+                "Text": "Identification",
+                "BoundingPolygon": [
+                  { "X": 410, "Y": 557 },
+                  { "X": 623, "Y": 556 },
+                  { "X": 622, "Y": 592 },
+                  { "X": 409, "Y": 590 }
+                ],
+                "Confidence": 0.993
+              },
+              {
+                "Text": "Number",
+                "BoundingPolygon": [
+                  { "X": 635, "Y": 556 },
+                  { "X": 766, "Y": 556 },
+                  { "X": 765, "Y": 593 },
+                  { "X": 634, "Y": 592 }
+                ],
+                "Confidence": 0.993
+              },
+              {
+                "Text": "(NIN)",
+                "BoundingPolygon": [
+                  { "X": 773, "Y": 556 },
+                  { "X": 858, "Y": 556 },
+                  { "X": 857, "Y": 593 },
+                  { "X": 772, "Y": 593 }
+                ],
+                "Confidence": 0.993
+              }
+            ]
+          },
+          {
+            "Text": "4637 875 9914",
+            "BoundingPolygon": [
+              { "X": 177, "Y": 590 },
+              { "X": 930, "Y": 592 },
+              { "X": 930, "Y": 671 },
+              { "X": 177, "Y": 669 }
+            ],
+            "Words": [
+              {
+                "Text": "4637",
+                "BoundingPolygon": [
+                  { "X": 177, "Y": 590 },
+                  { "X": 397, "Y": 593 },
+                  { "X": 396, "Y": 671 },
+                  { "X": 177, "Y": 671 }
+                ],
+                "Confidence": 0.99
+              },
+              {
+                "Text": "875",
+                "BoundingPolygon": [
+                  { "X": 466, "Y": 594 },
+                  { "X": 629, "Y": 595 },
+                  { "X": 627, "Y": 671 },
+                  { "X": 464, "Y": 671 }
+                ],
+                "Confidence": 0.99
+              },
+              {
+                "Text": "9914",
+                "BoundingPolygon": [
+                  { "X": 702, "Y": 595 },
+                  { "X": 917, "Y": 594 },
+                  { "X": 914, "Y": 671 },
+                  { "X": 700, "Y": 671 }
+                ],
+                "Confidence": 0.991
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "SmartCrops": {
+    "Values": [
+      {
+        "AspectRatio": 0.9,
+        "BoundingBox": { "X": 0, "Y": 66, "Width": 565, "Height": 628 }
+      },
+      {
+        "AspectRatio": 1.33,
+        "BoundingBox": { "X": 0, "Y": 131, "Width": 750, "Height": 563 }
+      }
+    ]
+  },
+  "Tags": {
+    "Values": [
+      { "Confidence": 0.9999981, "Name": "text" },
+      { "Confidence": 0.9915176, "Name": "human face" },
+      { "Confidence": 0.9408811, "Name": "person" },
+      { "Confidence": 0.8972595, "Name": "font" },
+      { "Confidence": 0.8498491, "Name": "man" },
+      { "Confidence": 0.84276533, "Name": "screenshot" }
+    ]
+  }
+}

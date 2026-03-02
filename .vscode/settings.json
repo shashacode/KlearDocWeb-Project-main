@@ -1,0 +1,5 @@
+{
+  "cSpell.words": ["Healt", "KDID", "SKEXP"],
+  "appService.defaultWebAppToDeploy": "/subscriptions/a39338fb-7efd-4656-b191-88affc964782/resourceGroups/ODL-Oluseyi-AI-Hack-1736994-01/providers/Microsoft.Web/sites/KlearDocWebApiBackend",
+  "appService.deploySubpath": "."
+}
